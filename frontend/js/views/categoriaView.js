@@ -5,7 +5,7 @@ export function renderizarCategorias(categorias) {
     <tr>
       <td>${item.id}</td><td>${escapeHtml(item.nome)}</td>
       <td>
-        <button type="button" class="btn btn-sm btn-outline-success"
+        <button type="button" class="btn btn-sm btn-outline-primary"
           data-acao="editar" data-id="${item.id}">Editar</button>
         <button type="button" class="btn btn-sm btn-outline-danger"
           data-acao="excluir" data-id="${item.id}">Excluir</button>
