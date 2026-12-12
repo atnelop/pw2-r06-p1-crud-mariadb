@@ -69,4 +69,4 @@ document.getElementById('listaCategorias').addEventListener('click', async event
   }
 });
 
-if (await atualizarLista()) exibirMensagem('Conectado. A lista foi consultada no MariaDB.');
+if (await atualizarLista()) exibirMensagem('Lista carregada (API ou modo offline).');
